@@ -19,6 +19,21 @@ export default function Home() {
         <svg></svg>
         <span className="sr-only sm:not-sr-only">User Profile</span>
       </a>
+
+      <div className="pl-16 mt-2 mb-4">
+        <div className="pointer-events-auto">Clickable</div>
+        <div className="pointer-events-none">Not Clickable</div>
+      </div>
+
+      <div className="my-4 flex flex-col">
+        <label>
+          <input type="checkbox" checked /> Browser default
+        </label>
+        <label>
+          <input type="checkbox" className="accent-pink-500" checked />
+          Customized
+        </label>
+      </div>
     </>
   );
 }
