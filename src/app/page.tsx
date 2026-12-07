@@ -20,6 +20,19 @@ export default function Home() {
         <span className="sr-only sm:not-sr-only">User Profile</span>
       </a>
 
+      <div className="pl-16 mt-2 mb-4">
+        <div className="pointer-events-auto">Clickable</div>
+        <div className="pointer-events-none">Not Clickable</div>
+      </div>
+
+      <div className="my-4 flex flex-col">
+        <label>
+          <input type="checkbox" checked /> Browser default
+        </label>
+        <label>
+          <input type="checkbox" className="accent-pink-500" checked />
+          Customized
+        </label>
       <div className="flex gap-2 mb-4">
         <button className="cursor-pointer bg-blue-500 text-white p-4 rounded">Click me</button>
         <button className="cursor-wait bg-blue-500 text-white p-4 rounded">Please wait</button>
