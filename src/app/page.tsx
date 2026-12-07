@@ -33,6 +33,14 @@ export default function Home() {
           <input type="checkbox" className="accent-pink-500" checked />
           Customized
         </label>
+      <div className="flex gap-2 mb-4">
+        <button className="cursor-pointer bg-blue-500 text-white p-4 rounded">Click me</button>
+        <button className="cursor-wait bg-blue-500 text-white p-4 rounded">Please wait</button>
+        <button className="cursor-not-allowed bg-blue-500 text-white p-4 rounded">No access</button>
+      </div>
+
+      <div className="flex">
+        <div className="animate-pulse h-8 w-8 rounded-full ...">Animate Pulse</div>
       </div>
     </>
   );
