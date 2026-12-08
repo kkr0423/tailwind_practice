@@ -51,6 +51,10 @@ export default function Home() {
           Animate Pulse
         </div>
       </div>
+
+      <div className="mb-4">
+        <p className="text-[min(10vw,70px)]">Something Nice</p>
+      </div>
     </>
   );
 }
