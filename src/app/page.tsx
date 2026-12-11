@@ -55,6 +55,34 @@ export default function Home() {
       <div className="mb-4">
         <p className="text-[min(10vw,70px)]">Something Nice</p>
       </div>
+
+      <div className="mb-4">
+        <div className="max-w-lg mx-auto p-8">
+          <details
+            className="open:bg-white dark:open:bg-slate-900 open:ring-1 open:ring-black/5 dark:open:ring-white/10 open:shadow-lg p-6 rounded-lg"
+            open
+          >
+            <summary className="text-sm leading-6 text-slate-900 dark:text-white font-semibold select-none">
+              Why do they call it Ovaltine?
+            </summary>
+            <div className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
+              <p>
+                The mug is round. The jar is round. They should call it
+                Roundtine.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div className="mb-4">
+        <label className="my-4 block">
+          <input
+            type="file"
+            className="block w-full file:text-sm file:mr-4 file:rounded-full file:border-0 file:bg-violet-50 file:px-4 file:py-2 file:font-semibold file:text-violet-700 hover:file:bg-violet-100"
+          />
+        </label>
+      </div>
     </>
   );
 }
